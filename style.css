@@ -8,17 +8,17 @@
 
 /* ===== Tokens: light ===== */
 :root {
-  --bg: #f5f4f1;
-  --wall: #e5e2da;
-  --text: #161616;
-  --soft: #4a4742;
-  --rule: #d8d5cd;
+  --bg: #e9e5da;
+  --wall: #d9d4c7;
+  --text: #1f1d1a;
+  --soft: #4a463f;
+  --rule: #c7c1b2;
   --accent: #7b1e2c;
   --inv-bg: #151515;
   --inv-text: #f1efe9;
   --inv-soft: #aaa79f;
-  --cone: rgba(255, 255, 255, 0.65);
-  --spot: rgba(255, 255, 255, 0.4);
+  --cone: rgba(255, 249, 232, 0.32);
+  --spot: rgba(255, 247, 228, 0.24);
   --art-shadow: 0 34px 50px rgba(20, 15, 10, 0.26), 0 2px 6px rgba(20, 15, 10, 0.28);
 
   --font-display: "Bodoni Moda", "Didot", Georgia, serif;
@@ -58,17 +58,17 @@
     --art-shadow: 0 34px 60px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.6);
   }
   :root:has(#theme:checked) {
-    --bg: #f5f4f1;
-    --wall: #e5e2da;
-    --text: #161616;
-    --soft: #4a4742;
-    --rule: #d8d5cd;
+    --bg: #e9e5da;
+    --wall: #d9d4c7;
+    --text: #1f1d1a;
+    --soft: #4a463f;
+    --rule: #c7c1b2;
     --accent: #7b1e2c;
     --inv-bg: #151515;
     --inv-text: #f1efe9;
     --inv-soft: #aaa79f;
-    --cone: rgba(255, 255, 255, 0.65);
-    --spot: rgba(255, 255, 255, 0.4);
+    --cone: rgba(255, 249, 232, 0.32);
+    --spot: rgba(255, 247, 228, 0.24);
     --art-shadow: 0 34px 50px rgba(20, 15, 10, 0.26), 0 2px 6px rgba(20, 15, 10, 0.28);
   }
 }
@@ -305,3 +305,33 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.
   .contact { background: #fff; color: #000; padding: 28px 0; }
   .contact-lead, .contact-facts dt { color: #444; }
 }
+
+/* =========================================================
+   Weight and legibility
+   Bodoni has very thin hairline strokes that fade into the
+   background, especially at large sizes. Heavier weights and
+   a sturdier optical size keep every stroke visible.
+   ========================================================= */
+body { font-weight: 450; }
+
+h1, h2, h3,
+.wordmark-name, .hero-sub, .hero-facts dd, .lede,
+.entry-main h3, .index-col h3, .label em,
+.big-mail, .contact-facts dd {
+  font-variation-settings: "opsz" 18;
+}
+
+h1, h2, h3 { font-weight: 600; }
+.wordmark-name,
+.hero-facts dd,
+.entry-main h3,
+.index-col h3 { font-weight: 600; }
+.hero-sub,
+.lede,
+.label em,
+.big-mail,
+.contact-facts dd { font-weight: 500; }
+
+.nav a { font-weight: 500; }
+.entry-meta, .hero-facts dt, .contact-facts dt, .label { font-weight: 500; }
+.entry-list li, .index-col li, .essay, .hero-lead { font-weight: 450; }
