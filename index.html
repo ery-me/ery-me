@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahroz Shahid | Product Manager and Graphic Designer</title>
+  <meta name="description" content="Mahroz Shahid is a product manager, graphic designer and Flutter app builder based in Lahore, Pakistan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%2343151a'/><rect x='12' y='11' width='40' height='26' fill='%23c4452b'/><rect x='12' y='43' width='40' height='11' fill='%23140609'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#about">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+
+      <a href="#home" class="wordmark" aria-label="Mahroz Shahid, home">
+        <svg class="logo-mark" viewBox="0 0 24 30" aria-hidden="true" focusable="false">
+          <rect class="logo-frame" x="0.5" y="0.5" width="23" height="29"/>
+          <rect x="3" y="3" width="18" height="24" fill="#43151a"/>
+          <rect x="4.5" y="5" width="15" height="11" fill="#c4452b"/>
+          <rect x="6.5" y="7" width="11" height="7" fill="#e28036"/>
+          <rect x="4.5" y="18.5" width="15" height="6" fill="#140609"/>
+        </svg>
+        <span class="wordmark-name">Mahroz Shahid</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+      <label for="menu-toggle" class="tool menu-btn">Menu</label>
+
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <input type="checkbox" id="theme" class="theme-toggle" aria-label="Switch between light and dark mode">
+      <script>try { if (localStorage.getItem("flipTheme") === "1") document.getElementById("theme").checked = true; } catch (e) {}</script>
+      <label for="theme" class="tool theme-btn" title="Switch between light and dark mode"><span class="theme-icon" aria-hidden="true"></span>Theme</label>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+
+        <div class="hero-text">
+          <h1><span>Mahroz</span><span>Shahid</span></h1>
+          <p class="hero-sub">Product management, graphic design and mobile app development.</p>
+
+          <dl class="hero-facts">
+            <div><dt>Based in</dt><dd>Lahore, Pakistan</dd></div>
+            <div><dt>Worked in</dt><dd>Pakistan and Sweden</dd></div>
+            <div><dt>Roles held</dt><dd>Three</dd></div>
+          </dl>
+
+          <p class="hero-links">
+            <a href="#experience" class="link-main">View experience</a>
+            <a href="mailto:mahrozshahid06@gmail.com" class="link-plain">Email me</a>
+          </p>
+        </div>
+
+        <figure class="wall" id="wall">
+          <div class="artwork">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract colour field painting in deep red and orange">
+              <defs>
+                <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#46161b"/>
+                  <stop offset="1" stop-color="#30100f"/>
+                </linearGradient>
+                <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+                <filter id="softer" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="15"/></filter>
+                <filter id="brush" x="0" y="0" width="100%" height="100%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.008 0.3" numOctaves="2" seed="11"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.92  0 0 0 0 0.82  0 0 0 0.45 -0.12"/>
+                </filter>
+                <filter id="grain" x="0" y="0" width="100%" height="100%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.6 -0.2"/>
+                </filter>
+                <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.75">
+                  <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+                  <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+                </radialGradient>
+              </defs>
+
+              <rect width="400" height="500" fill="url(#ground)"/>
+
+              <g filter="url(#soft)">
+                <rect x="46" y="50" width="308" height="226" fill="#bf4128"/>
+              </g>
+              <g filter="url(#softer)">
+                <rect x="74" y="78" width="252" height="168" fill="#e28036" opacity="0.8"/>
+              </g>
+              <g filter="url(#soft)">
+                <rect x="46" y="318" width="308" height="124" fill="#14060a" opacity="0.88"/>
+              </g>
+              <g filter="url(#softer)">
+                <rect x="84" y="344" width="232" height="70" fill="#7a2427" opacity="0.7"/>
+              </g>
+
+              <rect width="400" height="500" filter="url(#brush)" opacity="0.5"/>
+              <rect width="400" height="500" filter="url(#grain)"/>
+              <rect width="400" height="500" fill="url(#vignette)"/>
+            </svg>
+          </div>
+          <figcaption class="label">
+            <strong>Mahroz Shahid</strong>
+            <em>Untitled (colour field), 2026</em>
+            <span>Digital, variable size</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="wrap section-grid">
+        <div class="section-head"><h2>About</h2></div>
+        <div class="section-body">
+          <p class="lede">Results-oriented professional with a strong background in product management, operations, graphic design, and team leadership.</p>
+          <div class="essay">
+            <p>I coordinate supply chain operations, manage inventory and logistics, and work with cross-functional teams to improve workflows and business performance.</p>
+            <p>I communicate well with stakeholders, improve processes, and deliver efficient solutions in fast-paced, multicultural environments. With an Associate Degree in Information Technology and knowledge of Flutter, Dart, UI/UX design, API integration, and cross-platform app development, I combine technical skill with business and customer-focused thinking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="wrap section-grid">
+        <div class="section-head"><h2>Experience</h2></div>
+        <div class="section-body">
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-date">2024 to 2026</p>
+              <p>Boras, Sweden</p>
+            </div>
+            <div class="entry-main">
+              <h3>Product Manager</h3>
+              <p class="entry-org">Pizzabakeren Sverige</p>
+              <ul class="entry-list">
+                <li>Coordinated supply chain and operational workflows between warehouses and franchise stakeholders across multiple locations.</li>
+                <li>Managed inventory tracking, shipment scheduling, and logistics operations to ensure timely product delivery.</li>
+                <li>Collaborated with cross-functional teams to resolve operational issues and improve workflow efficiency.</li>
+                <li>Supported daily business operations through process monitoring and stakeholder communication.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-date">Jun 2022 to Jul 2023</p>
+              <p>Islamabad, Pakistan</p>
+            </div>
+            <div class="entry-main">
+              <h3>Graphic Designer</h3>
+              <p class="entry-org">Virtual Sights</p>
+              <ul class="entry-list">
+                <li>Designed digital marketing assets and visual content for web and social media campaigns.</li>
+                <li>Collaborated with cross-functional teams to create brand-aligned graphics and promotional materials.</li>
+                <li>Developed mockups and prototypes using Adobe Creative Suite for client and marketing presentations.</li>
+                <li>Maintained consistent visual identity across digital and print platforms.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-date">Multan</p>
+              <p>Pakistan</p>
+            </div>
+            <div class="entry-main">
+              <h3>Transcription Agent and Team Lead</h3>
+              <p class="entry-org">Red Crystal Communication's</p>
+              <ul class="entry-list">
+                <li>Led a transcription team, ensuring accurate and timely processing of client requests and communications.</li>
+                <li>Managed client inquiries and order processing to maintain service efficiency and quality standards.</li>
+                <li>Contributed insights from customer feedback to improve workflows and operational decisions.</li>
+                <li>Developed onboarding and training materials for new team members to support knowledge transfer.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="wrap section-grid">
+        <div class="section-head"><h2>Skills</h2></div>
+        <div class="section-body">
+          <div class="index">
+
+            <div class="index-col">
+              <h3>Product and operations</h3>
+              <ul>
+                <li>Product management</li>
+                <li>Supply chain and logistics</li>
+                <li>Inventory management</li>
+                <li>Process improvement</li>
+                <li>Workflow optimization</li>
+              </ul>
+            </div>
+
+            <div class="index-col">
+              <h3>Apps and data</h3>
+              <ul>
+                <li>Flutter and Dart</li>
+                <li>Mobile app development</li>
+                <li>API integration</li>
+                <li>UI/UX design</li>
+                <li>Data analysis</li>
+                <li>Problem solving</li>
+              </ul>
+            </div>
+
+            <div class="index-col">
+              <h3>Design</h3>
+              <ul>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>InDesign</li>
+                <li>Visual design</li>
+                <li>Branding</li>
+                <li>Digital content creation</li>
+              </ul>
+            </div>
+
+            <div class="index-col">
+              <h3>Working with people</h3>
+              <ul>
+                <li>Team leadership</li>
+                <li>Stakeholder communication</li>
+                <li>Multicultural teams</li>
+                <li>Fast-paced environments</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="wrap section-grid">
+        <div class="section-head"><h2>Education</h2></div>
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-date">University of Central Punjab</p>
+            </div>
+            <div class="entry-main">
+              <h3>Associate Degree in Information Technology</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="contact-lead">For product, design or app development work, please get in touch.</p>
+        <a class="big-mail" href="mailto:mahrozshahid06@gmail.com">mahrozshahid06@gmail.com</a>
+        <dl class="contact-facts">
+          <div><dt>Phone</dt><dd><a href="tel:+923100063288">+92 310 0063288</a></dd></div>
+          <div><dt>Location</dt><dd>Lahore, Pakistan</dd></div>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Mahroz Shahid</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Optional extras. The site works fully without this script. -->
+  <script>
+    (function () {
+      var theme = document.getElementById("theme");
+      if (theme) {
+        theme.addEventListener("change", function () {
+          try { localStorage.setItem("flipTheme", theme.checked ? "1" : "0"); } catch (e) {}
+        });
+      }
+
+      // Close the mobile menu after choosing a link
+      var menu = document.getElementById("menu-toggle");
+      document.querySelectorAll("#nav a").forEach(function (a) {
+        a.addEventListener("click", function () { if (menu) menu.checked = false; });
+      });
+
+      // Underline the nav link of the section on screen
+      var links = {};
+      document.querySelectorAll("#nav a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting || !links[entry.target.id]) return;
+            Object.keys(links).forEach(function (id) { links[id].removeAttribute("aria-current"); });
+            links[entry.target.id].setAttribute("aria-current", "true");
+          });
+        }, { rootMargin: "-45% 0px -50% 0px" });
+        Object.keys(links).forEach(function (id) {
+          var s = document.getElementById(id);
+          if (s) io.observe(s);
+        });
+      }
+
+      // A soft pool of light that follows the pointer across the gallery wall
+      var wall = document.getElementById("wall");
+      if (wall && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
+        wall.addEventListener("pointermove", function (e) {
+          var r = wall.getBoundingClientRect();
+          wall.style.setProperty("--mx", (e.clientX - r.left) + "px");
+          wall.style.setProperty("--my", (e.clientY - r.top) + "px");
+          wall.style.setProperty("--spot-on", "1");
+        });
+        wall.addEventListener("pointerleave", function () { wall.style.setProperty("--spot-on", "0"); });
+      }
+    })();
+  </script>
+</body>
+</html>
